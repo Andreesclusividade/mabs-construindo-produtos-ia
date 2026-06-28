@@ -1,0 +1,61 @@
+{
+  "name": "Construindo Produtos com IA — MABS",
+  "short_name": "MABS IA",
+  "description": "Vibe Coding, plataformas de IA (Claude Code, Z.AI GLM 5.2, Replit) e o passo a passo do conceito ao deploy. Aula interativa MABS.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#100d09",
+  "theme_color": "#100d09",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "orientation": "any",
+  "categories": ["education", "business", "productivity"],
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quiz",
+      "short_name": "Quiz",
+      "url": "/?source=pwa#quiz",
+      "description": "Teste o que você aprendeu"
+    },
+    {
+      "name": "Recursos",
+      "short_name": "Recursos",
+      "url": "/?source=pwa#recursos",
+      "description": "Templates de prompt e glossário"
+    },
+    {
+      "name": "Projeto Prático",
+      "short_name": "Projeto",
+      "url": "/?source=pwa#projeto-pratico",
+      "description": "Leve uma ideia do zero ao produto"
+    }
+  ]
+}
